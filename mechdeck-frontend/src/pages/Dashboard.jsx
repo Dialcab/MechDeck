@@ -8,7 +8,6 @@ function Dashboard() {
   return (
     <PageLayout title="Dashboard">
       <p>Welcome to the dashboard!</p>
-      <Button onClick={() => navigate('/login')}>Login</Button>
     </PageLayout>
   )
 }
