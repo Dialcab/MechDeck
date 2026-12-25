@@ -1,4 +1,3 @@
-
 import { SidebarTrigger } from '@/components/ui/sidebar'
 
 function NavBar() {

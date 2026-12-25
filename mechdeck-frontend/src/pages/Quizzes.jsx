@@ -1,3 +1,4 @@
+import { Link } from 'react-router'
 import {
   Card,
   CardAction,
@@ -18,6 +19,7 @@ import {
 } from "@/components/ui/select"
 import { Toggle } from "@/components/ui/toggle"
 import { ToggleGroup, ToggleGroupItem } from "@/components/ui/toggle-group"
+import { Button } from "@/components/ui/button"
 import { Badge } from "@/components/ui/badge"
 import { Play, FileQuestionMark, UserRoundCog, Timer } from 'lucide-react'
 
@@ -55,10 +57,10 @@ function Quizzes() {
             </Card>
           </CardContent>
           <CardFooter>
-            <button className="w-full rounded-md bg-primary px-4 py-3 text-sm font-semibold text-primary-foreground hover:bg-primary/90">
-              {/* <Play className="w-4 h-4 mr-2" /> */}
+            <Button className="w-full rounded-md bg-primary px-4 py-5 text-sm font-semibold text-primary-foreground hover:bg-primary/90">
+              <Play className="w-4 h-4 mr-2" data-icon="inline-start" />
               Start Daily Quiz
-            </button>
+            </Button>
           </CardFooter>
         </Card>
 
@@ -112,10 +114,10 @@ function Quizzes() {
             
           </CardContent>
           <CardFooter>
-            <button className="w-full rounded-md bg-primary px-4 py-3 text-sm font-semibold text-primary-foreground hover:bg-primary/90">
-              {/* <Play className="w-4 h-4 mr-2" /> */}
-              Start Practice Session
-            </button>
+            <Button className="w-full rounded-md bg-primary px-4 py-5 text-sm font-semibold text-primary-foreground hover:bg-primary/90" asChild render={<Link to="/quiz-session" />}>
+                <Play className="w-4 h-4 mr-2" data-icon="inline-start" />
+                Start Practice Session
+            </Button>
           </CardFooter>
         </Card>
 
@@ -144,10 +146,10 @@ function Quizzes() {
             </Card>
           </CardContent>
           <CardFooter>
-            <button className="w-full rounded-md bg-primary px-4 py-3 text-sm font-semibold text-primary-foreground hover:bg-primary/90">
-              {/* <Play className="w-4 h-4 mr-2" /> */}
+            <Button className="w-full rounded-md bg-primary px-4 py-5 text-sm font-semibold text-primary-foreground hover:bg-primary/90">
+              <Play className="w-4 h-4 mr-2" data-icon="inline-start" />
               Start Mock Exam
-            </button>
+            </Button>
           </CardFooter>
         </Card>
       </div>
