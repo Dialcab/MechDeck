@@ -5,6 +5,7 @@ import Dashboard from './pages/Dashboard'
 import Quizzes from './pages/Quizzes'
 import Performance from './pages/Performance'
 import RecentActivities from './pages/RecentActivities'
+import QuizSession from './pages/QuizSession'
 
 import Login from './pages/Login'
 import Register from './pages/Register'
@@ -19,6 +20,10 @@ function App() {
           <Route path="/performance" element={<Performance />} />
           <Route path="/recent-activities" element={<RecentActivities />} />
         </Route>
+
+        {/* <Route path="/quiz/:sessionId" element={<QuizSession />} /> */}
+        <Route path="/quiz-session" element={<QuizSession />} /> {/* FOR TESTING PURPOSES */}
+
         <Route path="/login" element={<Login />} />
         <Route path="/signup" element={<Register />} />
       </Routes>
