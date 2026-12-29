@@ -1,4 +1,6 @@
-import { Card, CardContent, CardFooter, CardHeader, CardTitle } from "@/components/ui/card"
+import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "@/components/ui/card"
+import PerformanceChart from "@/components/PerformanceChart"
+import { Separator } from "@/components/ui/separator"
 
 function Performance() {
   return (
@@ -56,10 +58,20 @@ function Performance() {
       </div>
       <div className="grid grid-cols-2 gap-4 mt-8">
         <Card>
-          Add Recharts Here
+          <CardHeader>
+            <CardTitle className="text-base font-bold">Performance Analytics</CardTitle>
+            <CardDescription>Chronological score progression and historical benchmarks</CardDescription>
+          </CardHeader>
+          <Separator />
+          <CardContent>
+            <p className="text-xs font-semibold text-muted-foreground pb-4">
+              SCORE PROGRESSION OVER RECENT SESSIONS (%)
+            </p>
+            <PerformanceChart />
+          </CardContent>
         </Card>
         <Card>
-          Add Progression Bar Here
+           Progression Bar
         </Card>
       </div>
     </div>
