@@ -1,6 +1,6 @@
 
 import { LayoutDashboard, BookCopy, TrendingUp, RotateCcwClock, User2 } from 'lucide-react'
-import { Link, useLocation } from 'react-router'
+import { Link, useLocation, useNavigate } from 'react-router'
 import {
   Sidebar as ShadcnSidebar,
   SidebarContent,
@@ -22,11 +22,17 @@ import { Button } from '@/components/ui/button'
 
 function Sidebar() {
   const location = useLocation()
+  const navigate = useNavigate()
+
+  const handleLogout = () => {
+    localStorage.removeItem('access_token')
+    navigate('/login', { replace: true })
+  }
 
   return (
     <ShadcnSidebar>
       <SidebarHeader className="px-4 py-4">
-        <span className="text-sm font-semibold">MechDeck</span>
+        <span className="text-sm font-semibold">MechDeck Logo</span>
       </SidebarHeader>
       <SidebarContent>
         <SidebarGroup>
@@ -89,7 +95,7 @@ function Sidebar() {
           <DropdownMenuContent>
             {/* <DropdownMenuItem>Profile</DropdownMenuItem> */}
             <DropdownMenuItem>Settings</DropdownMenuItem>
-            <DropdownMenuItem render={<Link to="/login" />}>
+            <DropdownMenuItem onClick={handleLogout}>
               Logout
             </DropdownMenuItem>
           </DropdownMenuContent>
